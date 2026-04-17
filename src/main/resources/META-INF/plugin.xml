@@ -1,0 +1,35 @@
+<idea-plugin>
+    <id>com.neelkirit.my-plugin</id>
+    <name>My Plugin</name>
+    <version>1.0.0</version>
+    <vendor>neelkirit</vendor>
+
+    <description><![CDATA[
+        TODO: Describe what your plugin does.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow
+                id="My Plugin"
+                secondary="true"
+                anchor="left"
+                order="after Project"
+                factoryClass="com.neelkirit.myplugin.MyToolWindowFactory"
+                icon="AllIcons.General.Modified"
+        />
+    </extensions>
+
+    <!--
+    <actions>
+        <action id="MyPlugin.MyAction"
+                class="com.neelkirit.myplugin.MyAction"
+                text="My Action"
+                description="TODO: describe action">
+            <add-to-group group-id="EditorTabPopupMenu" anchor="first"/>
+            <add-to-group group-id="ProjectViewPopupMenu" anchor="first"/>
+        </action>
+    </actions>
+    -->
+</idea-plugin>
